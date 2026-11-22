@@ -31,7 +31,7 @@ The tag gate reads these as well. They have defaults, so an operator does not ha
 | `LIVE_DOWNLOAD_URL` | `https://www.youtube.com/watch?v=jNQXAC9IVRw` | Public video passed to `Client.download` |
 | `LIVE_DOWNLOAD_TIMEOUT` | `900` | Seconds to wait for `ready` |
 
-Server settings that are not part of the gate: `MCP_TRANSPORT` defaults to `stdio`, `HOST` to `0.0.0.0`, `PORT` to `8765`, `SOCIAL_FETCH_NS` to `research`, and `SOCIALFETCH_REGION` to `US` when a trending call omits its argument. The installed library may also read `FOOTAGE_DOWNLOAD_ROOT`, `FOOTAGE_SEARCH_PROVIDER`, `BRAVE_SEARCH_API_KEY`, `BRAVE_API_KEY`, `SERPER_API_KEY`, `SOCIAL_FETCH_COBALT_URL`, and `XDG_DATA_HOME`. Leave those unset unless you already use them.
+Server settings that are not part of the gate: `MCP_TRANSPORT` defaults to `stdio`, `HOST` to `127.0.0.1`, `PORT` to `8766`, `SOCIAL_FETCH_NS` to `research`, and `SOCIALFETCH_REGION` to `US` when a trending call omits its argument. The installed library may also read `FOOTAGE_DOWNLOAD_ROOT`, `FOOTAGE_SEARCH_PROVIDER`, `BRAVE_SEARCH_API_KEY`, `BRAVE_API_KEY`, `SERPER_API_KEY`, `SOCIAL_FETCH_COBALT_URL`, and `XDG_DATA_HOME`. Leave those unset unless you already use them.
 
 GitHub secret names match the environment names: `SOCIALFETCH_API_KEY` and `EASYDOWN_API_KEY`. Do not put either value in the repository.
 

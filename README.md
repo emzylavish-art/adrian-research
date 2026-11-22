@@ -25,15 +25,15 @@ PYTHONPATH=. python -m research_mcp.server
 ## Start (Streamable HTTP)
 
 ```bash
-PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8765 python -m research_mcp.server
+PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8766 python -m research_mcp.server
 ```
 
-Endpoint: `http://127.0.0.1:8765/mcp`
+Endpoint: `http://127.0.0.1:8766/mcp`
 
 Optional data directory:
 
 ```bash
-SOCIAL_FETCH_DATA_DIR=./mcp-data PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8765 python -m research_mcp.server
+SOCIAL_FETCH_DATA_DIR=./mcp-data PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8766 python -m research_mcp.server
 ```
 
 ## Access
@@ -100,7 +100,7 @@ Optional process settings:
 | --- | --- | --- |
 | `MCP_TRANSPORT` | `stdio` | `stdio` or `streamable-http` |
 | `HOST` | `0.0.0.0` | HTTP bind address |
-| `PORT` | `8765` | HTTP port. Set this if 8765 is taken. |
+| `PORT` | `8766` | HTTP port for same-PC use with Adrian Social. Social stays on 8765. |
 | `SOCIAL_FETCH_DATA_DIR` | `./mcp-data` | local jobs, saved resources, and the release proof |
 | `SOCIAL_FETCH_NS` | `research` | download namespace |
 | `SOCIALFETCH_REGION` | `US` | TikTok trending region when the tool argument is omitted |
@@ -112,7 +112,7 @@ Optional process settings:
 
 The installed library also reads `FOOTAGE_DOWNLOAD_ROOT`, `FOOTAGE_SEARCH_PROVIDER`, `BRAVE_SEARCH_API_KEY`, `BRAVE_API_KEY`, `SERPER_API_KEY`, `SOCIAL_FETCH_COBALT_URL`, and `XDG_DATA_HOME`. None of those are required. Leave them unset unless you already use them.
 
-`8765` is only the default. If that port is taken, set `PORT` before starting HTTP mode.
+`8766` is the default when Research runs on the same PC as Social. Social stays on 8765. Set `PORT` only if 8766 is taken.
 
 EasyDown published costs, from its OpenAPI file: 1 credit for most platforms, 3 for YouTube, 2 for Threads, 2 for Kuaishou, 10 for Xiaohongshu. Failures are not charged. The response JSON does not report the charged amount.
 
