@@ -12,7 +12,7 @@ Threads, Douyin, Bilibili, Weibo, Kuaishou, Xiaohongshu, Toutiao — seven platf
 Bluesky — flagged as priority but no Bluesky-specific REST endpoints were named because Social Fetch’s public docs may not list them. The audit checks whether api.socialfetch.dev/v1/bluesky exists. If not, Bluesky stays download-and-resource only.
 Adrian OS — referenced as the consumer system. If it doesn’t exist yet or has a different name or MCP registration format, Phase 8’s instructions are wrong. The audit or you should confirm what Adrian OS actually is before Phase 8 starts.
 Test runner — no pytest or unittest declaration. Default to pytest. Add pytest to requirements.txt.
-Port 8765 — assumed free. If something else binds it, the HTTP mode fails. Document that PORT is overridable, which it is via env var, so this is minor but worth one line in the README.
+Port 8766 — default for same-PC use with Adrian Social on 8765. PORT remains overridable.
 The normalize function in section 1.2 had garbled syntax in places — lines with bare variable references instead of assignments. Manus must rewrite it cleanly rather than copying it verbatim. Same for the RESOLVERS regex entries that contained spaces inside character classes or pattern bodies — those won’t compile. Rewrite every regex from the pattern intent, not the literal text.
 api_get header logic — socialfetch uses x-api-key, EasyDown assumed Bearer. The openapi.json will show EasyDown’s real auth scheme. Use that. Don’t assume Bearer.
 download_video auto-export — the blueprint says auto-export when output_dir is given and status is ready. If _client.download with wait=True already returns the file path, the export call may be redundant. The audit checks whether download’s return includes a local path.

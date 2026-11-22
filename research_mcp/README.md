@@ -11,7 +11,7 @@ PYTHONPATH=. python -m research_mcp.server
 Streamable HTTP:
 
 ```bash
-PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8765 python -m research_mcp.server
+PYTHONPATH=. MCP_TRANSPORT=streamable-http PORT=8766 python -m research_mcp.server
 ```
 
-Endpoint: `http://127.0.0.1:8765/mcp`
+Endpoint: `http://127.0.0.1:8766/mcp`

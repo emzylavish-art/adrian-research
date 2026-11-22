@@ -81,7 +81,7 @@ class GetPostTests(unittest.TestCase):
     def test_original_server_text_preserved(self):
         current = (ROOT / "research_mcp/server.py").read_text()
         self.assertIn("def search_videos(", current)
-        self.assertIn('host=os.getenv("HOST", "0.0.0.0")', current)
+        self.assertIn('host=os.getenv("HOST", "127.0.0.1")', current)
         self.assertLess(current.index("def search_videos("), current.index("def get_post("))
         self.assertTrue(current.rstrip().endswith("main()"))
 
