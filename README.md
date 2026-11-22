@@ -99,7 +99,7 @@ Optional process settings:
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `MCP_TRANSPORT` | `stdio` | `stdio` or `streamable-http` |
-| `HOST` | `0.0.0.0` | HTTP bind address |
+| `HOST` | `127.0.0.1` | HTTP bind address. Loopback by default. |
 | `PORT` | `8766` | HTTP port for same-PC use with Adrian Social. Social stays on 8765. |
 | `SOCIAL_FETCH_DATA_DIR` | `./mcp-data` | local jobs, saved resources, and the release proof |
 | `SOCIAL_FETCH_NS` | `research` | download namespace |
